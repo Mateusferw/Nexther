@@ -1,7 +1,8 @@
 {
- "info": "{\"version\":\"0.1.111.178\",\"build\":\"1.5.31\",\"pack\":{\"size\":887038,\"sha256\":\"530b83ea286ed6d989552c6444ee45b8bea91f65bb10097983c63d4aab291b72\"},\"program\":{\"size\":4251648,\"sha256\":\"8ff974c86b23d8a09693ae2be780bd2f108bd130efbe1e0820164d742d3a5cd0\"}}",
- "sig": "6JcVKqWb4gu11PpAMr1HFHrP46RSetEVHVkRZZg9uQwyHY2Hi2g4gSex7tyWUjNSw+xyx2SpoDVuGVPh8R0MDQ==",
+ "info": "{\"version\":\"0.1.111.180\",\"build\":\"1.5.31\",\"pack\":{\"size\":887708,\"sha256\":\"15da3f767516693312b2034486165a7f411b407ba2d917f37bb8fd868b56899c\"},\"program\":{\"size\":4251648,\"sha256\":\"8ff974c86b23d8a09693ae2be780bd2f108bd130efbe1e0820164d742d3a5cd0\"}}",
+ "sig": "sZr/nz05QDMg575RyIHW9OGR+OquoKZtbEpEGTkGDsFrm/UrDMxGWYMK5/tjLuAjc7x8PqIrDec3inbcnJmKBg==",
  "notes": [
-  "Primeira versão recebida pela internet"
+  "Versão nova chega em até 2 minutos",
+  "O painel mostra quando há versão pronta, com o botão Atualizar"
  ]
 }
