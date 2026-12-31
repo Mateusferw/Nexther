@@ -1,7 +1,8 @@
 {
- "info": "{\"version\":\"0.1.111.189\",\"build\":\"1.5.34\",\"pack\":{\"size\":934242,\"sha256\":\"9418e5a957b7641c8d97f1a0293831a1358c3b052267baff9bf015448cae437c\"},\"program\":{\"size\":4273152,\"sha256\":\"8ba97d0af5826fffe98ee558bf6b16685ee2a3feb1c1a8d8a7fcad9fde1a3eae\"}}",
- "sig": "9/c0qTGDEXdcFk0s0H954saXHURaCglxW1WcnL81UXBMRtfvgyFDYt1GfXeJElUC+aVd4wLRdiLdmKex7rZNBQ==",
+ "info": "{\"version\":\"0.1.111.190\",\"build\":\"1.5.35\",\"pack\":{\"size\":934613,\"sha256\":\"ed4dcdcd10ba34bf7fcbc8158cfaf95cd6505e952cc8efa4ec875b5f43847901\"},\"program\":{\"size\":4281856,\"sha256\":\"fd1fdc87107b1454f40383cd6ce08c2b468bdbec29764ffbff954b5907d5a55d\"}}",
+ "sig": "10EHIGjSsLsQvZN1uQBXUj81s9sLifKqC6rueM11dROtLHN+/gFhXgUJFjD9fAqc/uW52Z60kfik2C271UwjCg==",
  "notes": [
+  "Corrige a atualização que recarregava e não trocava de versão.",
   "Fila de novelas: mande vários ZIPs e uma começa quando a outra termina.",
   "Várias contas do Flow: troque pelo painel, veja o saldo de cada uma e divida a novela quando faltar crédito.",
   "Jarvis: depois das tentativas automáticas, sempre manda o prompt mudado e mostra o que fez em cada take.",
