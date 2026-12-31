@@ -1,8 +1,9 @@
 {
- "info": "{\"version\":\"0.1.111.180\",\"build\":\"1.5.31\",\"pack\":{\"size\":887708,\"sha256\":\"15da3f767516693312b2034486165a7f411b407ba2d917f37bb8fd868b56899c\"},\"program\":{\"size\":4251648,\"sha256\":\"8ff974c86b23d8a09693ae2be780bd2f108bd130efbe1e0820164d742d3a5cd0\"}}",
- "sig": "sZr/nz05QDMg575RyIHW9OGR+OquoKZtbEpEGTkGDsFrm/UrDMxGWYMK5/tjLuAjc7x8PqIrDec3inbcnJmKBg==",
+ "info": "{\"version\":\"0.1.111.182\",\"build\":\"1.5.32\",\"pack\":{\"size\":889316,\"sha256\":\"c87be2cae6700a0c8b23fab00d31de67a0f3ea89a1924f94d22471d2eceaa387\"},\"program\":{\"size\":4255744,\"sha256\":\"972acf14c2b0251f360b5749287898b87eee9142f3346fce3445fa1fa849edde\"}}",
+ "sig": "k3XHJpqCnmuIMVDpuY2IO5jlXtQtjuCjenI/nWUZgqCKJ8pCWh2I9JCJgLCJP951w370RqnRULVzzPsxddSDAg==",
  "notes": [
-  "Versão nova chega em até 2 minutos",
-  "O painel mostra quando há versão pronta, com o botão Atualizar"
+  "Duplo clique no take envia antes a imagem que falta no projeto",
+  "Novela refeita em outro projeto: continua os takes que faltam, também em outra conta",
+  "Novela já guardada não é alterada: a nova fica em Downloads"
  ]
 }
