@@ -1,8 +1,9 @@
 {
- "info": "{\"version\":\"0.1.111.191\",\"build\":\"1.5.36\",\"pack\":{\"size\":934612,\"sha256\":\"7ece5482a35d6c1d872e84641fa16e576b390dc61e11d51b594d48f4f39bcdf3\"},\"program\":{\"size\":4285952,\"sha256\":\"755aa1323dbe6a57bac036ea865df749c532d903969c367d1157b18e31ce8f8f\"}}",
- "sig": "ulqvj0WKN5bopxQkdo9aoemY1QmnMcr3W676DM+xDNpJQo0nxtXdV7aANAXZYOSrm6sNY6C+KkMvl3UIXXGUBg==",
+ "info": "{\"version\":\"0.1.111.193\",\"build\":\"1.5.38\",\"pack\":{\"size\":935224,\"sha256\":\"8daa2f69b30e87c1926e7430e1bcd2f2b352c680aae7f9e32f20d4d14d2155b3\"},\"program\":{\"size\":4308992,\"sha256\":\"e7500f6d5724c32c660372fff1bf5b00a382f979e46cb2ad3765e202ef69f3d8\"}}",
+ "sig": "GrkZEGP+0XY6aD9+7ovl7puqB4pZLimKXZ8M4qe3ltojdl0fG10UyUGolD5OcNDtfCc+jtUp09XeZE3l4KYeCg==",
  "notes": [
-  "Corrige a atualização que recarregava e não trocava de versão, com a pasta em qualquer lugar do computador.",
+  "Atualização corrigida para quem ficou preso na versão antiga.",
+  "Fica só uma pasta da Nexther em uso. Se houver outra repetida, ela vai para uma pasta de backup; nada é apagado.",
   "Fila de novelas: mande vários ZIPs e uma começa quando a outra termina.",
   "Várias contas do Flow: troque pelo painel, veja o saldo de cada uma e divida a novela quando faltar crédito.",
   "Jarvis: depois das tentativas automáticas, sempre manda o prompt mudado e mostra o que fez em cada take.",
