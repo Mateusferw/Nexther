@@ -1,9 +1,12 @@
 {
- "info": "{\"version\":\"0.1.111.182\",\"build\":\"1.5.32\",\"pack\":{\"size\":889316,\"sha256\":\"c87be2cae6700a0c8b23fab00d31de67a0f3ea89a1924f94d22471d2eceaa387\"},\"program\":{\"size\":4255744,\"sha256\":\"972acf14c2b0251f360b5749287898b87eee9142f3346fce3445fa1fa849edde\"}}",
- "sig": "k3XHJpqCnmuIMVDpuY2IO5jlXtQtjuCjenI/nWUZgqCKJ8pCWh2I9JCJgLCJP951w370RqnRULVzzPsxddSDAg==",
+ "info": "{\"version\":\"0.1.111.189\",\"build\":\"1.5.34\",\"pack\":{\"size\":934242,\"sha256\":\"9418e5a957b7641c8d97f1a0293831a1358c3b052267baff9bf015448cae437c\"},\"program\":{\"size\":4273152,\"sha256\":\"8ba97d0af5826fffe98ee558bf6b16685ee2a3feb1c1a8d8a7fcad9fde1a3eae\"}}",
+ "sig": "9/c0qTGDEXdcFk0s0H954saXHURaCglxW1WcnL81UXBMRtfvgyFDYt1GfXeJElUC+aVd4wLRdiLdmKex7rZNBQ==",
  "notes": [
-  "Duplo clique no take envia antes a imagem que falta no projeto",
-  "Novela refeita em outro projeto: continua os takes que faltam, também em outra conta",
-  "Novela já guardada não é alterada: a nova fica em Downloads"
+  "Fila de novelas: mande vários ZIPs e uma começa quando a outra termina.",
+  "Várias contas do Flow: troque pelo painel, veja o saldo de cada uma e divida a novela quando faltar crédito.",
+  "Jarvis: depois das tentativas automáticas, sempre manda o prompt mudado e mostra o que fez em cada take.",
+  "Se um take ficar de fora, nada é baixado sozinho. Você decide se baixa os prontos.",
+  "Escolha de takes também depois de concluída, arrastando o mouse.",
+  "Configurações em janela inteira, com explicações mais claras."
  ]
 }
